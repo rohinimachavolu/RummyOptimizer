@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RummyOptimizer", "RummyOptimizer.csproj", "{0733EA82-5FE0-7812-4B81-BF6BD552BAB7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0733EA82-5FE0-7812-4B81-BF6BD552BAB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0733EA82-5FE0-7812-4B81-BF6BD552BAB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0733EA82-5FE0-7812-4B81-BF6BD552BAB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0733EA82-5FE0-7812-4B81-BF6BD552BAB7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {671FCA73-139E-4DE8-81C7-892EE0B0146F}
+	EndGlobalSection
+EndGlobal

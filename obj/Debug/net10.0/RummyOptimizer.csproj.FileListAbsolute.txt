@@ -1,0 +1,14 @@
+/Users/rohinimachavolu/Desktop/RummyOptimizer/bin/Debug/net10.0/RummyOptimizer
+/Users/rohinimachavolu/Desktop/RummyOptimizer/bin/Debug/net10.0/RummyOptimizer.deps.json
+/Users/rohinimachavolu/Desktop/RummyOptimizer/bin/Debug/net10.0/RummyOptimizer.runtimeconfig.json
+/Users/rohinimachavolu/Desktop/RummyOptimizer/bin/Debug/net10.0/RummyOptimizer.dll
+/Users/rohinimachavolu/Desktop/RummyOptimizer/bin/Debug/net10.0/RummyOptimizer.pdb
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/RummyOptimizer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/RummyOptimizer.AssemblyInfoInputs.cache
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/RummyOptimizer.AssemblyInfo.cs
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/RummyOptimizer.csproj.CoreCompileInputs.cache
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/RummyOptimizer.dll
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/refint/RummyOptimizer.dll
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/RummyOptimizer.pdb
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/RummyOptimizer.genruntimeconfig.cache
+/Users/rohinimachavolu/Desktop/RummyOptimizer/obj/Debug/net10.0/ref/RummyOptimizer.dll
